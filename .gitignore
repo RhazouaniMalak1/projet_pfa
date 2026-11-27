@@ -1,5 +1,22 @@
-.venv/ 
-venv/ 
-__pycache__/ 
-.pytest_cache/ 
-.streamlit/ 
+# Environnements Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+# Streamlit et secrets
+.streamlit/
+.env
+.env.*
+
+# Base de données
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache et sauvegardes
+data/cache/
+*.bak
+
+# Images de tests et scans locaux
+data/scans_images/
